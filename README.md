@@ -10,11 +10,13 @@ buyer who has read the fine print and would like a word with the manager.
 
 ## The review
 
-> 2/5 stars: 47 messages to plan one dinner, zero dinners held, and I celebrated a cancelled plan like a holiday.
+> One star: my bank charged me $35 for having $12, then emailed me budgeting tips.
 
-Forty-seven messages. Zero dinners. The cancellation felt like a holiday.
-Anyone who has tried to schedule four adults into one restaurant will
-recognize the product immediately — and the relief when it falls apart.
+Thirty-five dollars for the crime of having twelve. Then the lecture,
+delivered by email, from the very institution that took the money. Anyone
+who has ever been fined for being broke will recognize the product
+immediately — and the special adult humiliation of being given budgeting
+advice by the people who just emptied the account.
 
 ## Run it
 
@@ -29,5 +31,5 @@ directory.
 
 ## License
 
-MIT — see `LICENSE`. Returns on adulthood itself remain, regrettably,
-unavailable.
+MIT — see `LICENSE`. SPDX-License-Identifier: MIT. Refunds on adulthood
+itself remain, regrettably, unavailable.
