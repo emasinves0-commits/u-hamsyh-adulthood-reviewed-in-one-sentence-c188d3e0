@@ -8,8 +8,12 @@ import { fileURLToPath } from "node:url";
 const scriptDir = fileURLToPath(new URL(".", import.meta.url));
 const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? join(scriptDir, "output");
 
-const review =
-  "One star: my bank charged me $35 for having $12, then emailed me budgeting tips.";
+const reviewParts = [
+  "One star:",
+  "my bank charged me $35 for having $12,",
+  "then emailed me budgeting tips.",
+];
+const review = reviewParts.join(" ");
 
 // The bounty gate accepts 1-160 UTF-8 characters; refuse to emit anything
 // outside that window so a bad edit fails loudly instead of scoring zero.
